@@ -21,7 +21,7 @@
 <path d="M127 177 L205 196" stroke="#1f5e4b" stroke-width="2"/>
 <circle cx="127" cy="73" r="4" fill="#1f5e4b"/><circle cx="127" cy="177" r="4" fill="#1f5e4b"/>
 <text x="209" y="58" font-size="13" font-weight="700" fill="#1f5e4b">금속 클립</text>
-<text x="209" y="200" font-size="13" font-weight="700" fill="#1f5e4b">= 안전선(접지)</text>
+<text x="209" y="200" font-size="13" font-weight="700" fill="#1f5e4b">= 접지선(PE)과 연결</text>
 <text x="115" y="244" font-size="17" font-weight="900" fill="#1f5e4b" text-anchor="middle">접지 콘센트</text>
 <text x="115" y="266" font-size="12.5" fill="#5f6764" text-anchor="middle">새는 전기를 땅으로 보내요</text>
 
