@@ -31,6 +31,7 @@ function handsBox(p){
   return `<aside class="hands" aria-label="시작 전에 확인">
 <div class="hands-row"><b class="hands-k">어디까지</b><p>${o.level}</p></div>
 <div class="hands-row"><b class="hands-k stop">멈춤</b><div><p>하나라도 맞으면 시작하지 말고 기사님께.</p><ul>${o.stop.map(s=>`<li>${s}</li>`).join("")}</ul></div></div>
+<div class="hands-row"><b class="hands-k">누구 몫</b><p><b>월세·전세·회사 건물</b>이면 분전반·벽 속 배선은 집주인·관리실 몫이에요. 손대기 전에 먼저 알려요.</p></div>
 <div class="hands-row"><b class="hands-k">기본값</b><p>헷갈리면 <b>기사님께 맡기는 게 기본</b>이에요.${p.say ? ' <a href="#send">보낼 문장 바로 가기 ↓</a>' : ' <a href="#p5-2">기사님께 보낼 문장 만들기(5-2쪽)</a>'}</p></div>
 </aside>
 `;
@@ -41,6 +42,8 @@ function article(p, prev, next, partNo, partName){
 <div class="inner">
 <header class="title"><h1>${p.t1}<span>${p.t2}</span></h1><p>${p.sub}</p></header>\n`;
   if (p.handsOn) h += handsBox(p);
+  if (p.office) h += `<aside class="office" aria-label="회사·건물이라면"><b class="office-k">회사·건물이라면</b><p>${p.office}</p></aside>
+`;
   if (p.img) h += photo(p);
   if (p.svg) h += `<section><h2 class="sec-h">${p.svgH}</h2>${p.svgLead?`<p class="lead">${p.svgLead}</p>`:""}<div class="svgbox">${p.svg}</div>${p.svgNote?`<p class="note">${p.svgNote}</p>`:""}</section>\n`;
   if (p.raw) h += `<section><h2 class="sec-h">${p.rawH}</h2>${p.raw}</section>\n`;

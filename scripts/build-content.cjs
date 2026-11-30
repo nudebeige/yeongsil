@@ -109,6 +109,10 @@ mark.blank{background:rgba(245,166,35,.28);color:inherit;border-bottom:2px dashe
 a.say-more{display:inline-block;border:1.5px solid var(--green);border-radius:8px;padding:8px 14px;font-weight:700;font-size:14px;color:var(--green);text-decoration:none;background:var(--paper)}
 a.say-more:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
 #say{scroll-margin-top:72px}
+.office{border:2px solid var(--water);background:var(--water-soft);border-radius:12px;padding:12px 14px;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:start;font-size:14.5px;line-height:1.6}
+.office-k{font-size:13px;font-weight:900;color:var(--water);white-space:nowrap;padding-top:1px}
+.office p{margin:0}
+@media (max-width:480px){.office{grid-template-columns:1fr}}
 .kind{display:inline-block;vertical-align:2px;margin-right:6px;font-size:11.5px;font-weight:900;line-height:1;padding:4px 7px;border-radius:999px;border:1.5px solid}
 .kind.kv{color:var(--water);border-color:var(--water);background:var(--water-soft)}
 .kind.kh{color:#fff;border-color:var(--green);background:var(--green)}
