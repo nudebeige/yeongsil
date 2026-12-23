@@ -1,0 +1,26 @@
+<svg viewBox="0 0 560 330" role="img" aria-label="도면 기호 여섯 가지: 콘센트는 세로줄 두 개가 든 동그라미, 스위치는 까만 점, 3로 스위치는 까만 점 옆 숫자 3, 전등은 빈 동그라미, 형광등은 가운데 동그라미가 있는 긴 네모, 분전반은 반만 칠한 네모" xmlns="http://www.w3.org/2000/svg">
+<rect width="560" height="330" rx="16" fill="#eef1f0"/>
+<g fill="#fff" stroke="#d6dbd8">
+<rect x="14" y="14" width="170" height="146" rx="12"/><rect x="195" y="14" width="170" height="146" rx="12"/><rect x="376" y="14" width="170" height="146" rx="12"/>
+<rect x="14" y="170" width="170" height="146" rx="12"/><rect x="195" y="170" width="170" height="146" rx="12"/><rect x="376" y="170" width="170" height="146" rx="12"/>
+</g>
+<g stroke="#1d2623" stroke-width="3.5" fill="none">
+<circle cx="99" cy="58" r="24"/><path d="M91 35.5 V80.5 M107 35.5 V80.5"/>
+<circle cx="99" cy="214" r="24"/>
+<rect x="232" y="201" width="96" height="26"/><circle cx="280" cy="214" r="13" fill="#fff"/>
+<rect x="421" y="194" width="80" height="40"/>
+</g>
+<path d="M421 234 V194 L501 234 Z" fill="#1d2623"/>
+<circle cx="280" cy="58" r="12" fill="#1d2623"/><circle cx="456" cy="58" r="12" fill="#1d2623"/>
+<g font-family="Noto Sans KR, Malgun Gothic, sans-serif" text-anchor="middle" fill="#1d2623">
+<text x="480" y="74" font-size="22" font-weight="900">3</text>
+<g font-size="19" font-weight="900">
+<text x="99" y="114">콘센트</text><text x="280" y="114">스위치</text><text x="461" y="114">3로 스위치</text>
+<text x="99" y="270">전등</text><text x="280" y="270">형광등</text><text x="461" y="270">분전반</text>
+</g>
+<g font-size="15" font-weight="700" fill="#5d6a66">
+<text x="99" y="140">옆 E 접지, WP 방수</text><text x="280" y="140">한 곳에서 켜요</text><text x="461" y="140">두 곳에서 켜요</text>
+<text x="99" y="296">천장·벽 등</text><text x="280" y="296">긴 등</text><text x="461" y="296">차단기 상자</text>
+</g>
+</g>
+</svg>

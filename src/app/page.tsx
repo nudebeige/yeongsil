@@ -62,6 +62,7 @@ export default function Home() {
             <h2>처음부터 차근차근</h2>
             <p className="sub">우리 집 전기가 어떻게 생겼는지부터 알면, 고장 났을 때 훨씬 덜 당황해요. 부를 누르면 쪽 목록이 펼쳐져요.</p>
             <div style={{ marginTop: 20 }}>
+              <p className="all-link" style={{ margin: "0 0 16px" }}><Link href="/0-3">오늘 5분, 미리 해 둘 네 가지부터 →</Link></p>
               {home.parts.map((p, i) => (
                 <details className="part" id={p.id} key={p.id}>
                   <summary>

@@ -11,7 +11,7 @@ const g = load("gen.js");
 
 // ── 쪽 데이터 모으기
 const D0 = load("d0.js"), D1 = load("d1.js"), D2 = load("d2.js"), D3 = load("d3.js"), D4 = load("d4.js"), D5 = load("d5.js");
-const EX = load("d_extra.js"); D1.push(...EX[1]); D3.push(...EX[3]); D5.push(...EX[5]);
+const EX = load("d_extra.js"); D0.push(...load("d0_extra.js")); D1.push(...EX[1]); D3.push(...EX[3]); D5.push(...EX[5]);
 const by = arr => Object.fromEntries(arr.map(p => [p.id, p]));
 const P = { ...by(D0), ...by(D1), ...by(D2), ...by(D3), ...by(D4), ...by(D5) };
 // 직접 그린 그림
@@ -28,7 +28,7 @@ Object.assign(P["5-8"], { svgH: "관리실이 우리 집을 바로 아는 이유
 Object.assign(P["5-9"], { svgH: "이 순서로, 세 가지만", svg: sv("g59") });
 Object.assign(P["3-10"], { rawH: "좋은 견적서는 이렇게 생겼어요 (내역서형)", raw: r("quote.html"), svgH: "견적서 받으면 이것만", svg: sv("g310") });
 P["3-10"].water = "같은 공사인데 견적이 두 배씩 차이 나는 건 견적 방식이 달라서인 경우가 많아요. '총 얼마'로 뭉친 견적(일식)보다, 자재와 인건비를 줄마다 나눈 견적(내역서형)이 비교하기도 따지기도 쉬워요.";
-for (const f of ["patch.js", "patch2.js", "patch3.js", "patch4.js", "patch5.js", "patch6.js", "patch7.js", "patch8.js", "patch9.js", "patch10.js", "patch11.js", "patch12.js", "patch13.js", "patch14.js"]) load(f)(P);
+for (const f of ["patch.js", "patch2.js", "patch3.js", "patch4.js", "patch5.js", "patch6.js", "patch7.js", "patch8.js", "patch9.js", "patch10.js", "patch11.js", "patch12.js", "patch13.js", "patch14.js", "patch15.js"]) load(f)(P);
 
 // ── 글(article) 나누기
 const splitArticles = html => (html.match(/<article[\s\S]*?<\/article>/g) || []);
@@ -89,7 +89,8 @@ const extra = `
 .svgbox.zoom svg{min-width:600px}
 .zoomhint{font-size:12px;color:var(--muted);margin:2px 0 0}
 @media (min-width:640px){.zoomhint{display:none}}
-@media (max-width:480px){.svgbox{margin-inline:-12px}}
+@media (max-width:480px){.svgbox{margin-inline:-12px}
+.svgbox:not(.zoom) svg :is([font-size="11.5"],[font-size="12"],[font-size="12.5"],[font-size="13"],[font-size="13.5"],[font-size="14"],.s-sub,.s-wh,.s-ok,.s-bad,.s-txt){font-size:15.2px}}
 .cases{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
 .cases li{border-left:3px solid var(--amber);padding:2px 0 2px 12px;font-size:14.5px;display:flex;flex-direction:column}
 .cases li b{font-size:15px}
@@ -125,7 +126,16 @@ a.say-more:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
 .hands-row a{color:var(--green);font-weight:700}
 .hands-k{font-size:13px;font-weight:900;color:var(--ink)}
 .hands-k.stop{color:var(--coral)}
+.order h3,.quiz summary{word-break:keep-all}
 #send{scroll-margin-top:72px}
+.quiz{display:flex;flex-direction:column;gap:8px}
+.quiz details{border:1.5px solid var(--line);border-radius:12px;background:var(--paper)}
+.quiz summary{display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:center;padding:10px 12px;cursor:pointer;font-weight:700;font-size:15px;list-style:none}
+.quiz summary::-webkit-details-marker{display:none}
+.quiz summary::after{content:"답 보기";font-size:12.5px;color:var(--green)}
+.quiz details[open] summary::after{content:"접기"}
+.quiz summary:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:12px}
+.quiz p{margin:0;padding:0 12px 12px 58px;font-size:14.5px;line-height:1.6}
 .pager{display:flex;justify-content:space-between;gap:12px;font-size:14px;font-weight:700;padding-block:4px 8px}
 .pager a{text-decoration:none;color:var(--green)}
 .pager a:last-child{text-align:right}

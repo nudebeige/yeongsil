@@ -20,9 +20,9 @@
 <g fill="#6aa8e0"><path d="M80 78 c-5 8 -7 12 -7 15 a7 7 0 0 0 14 0 c0 -3 -2 -7 -7 -15z"/><path d="M80 104 c-4 6 -5 9 -5 11 a5 5 0 0 0 10 0 c0 -2 -1 -5 -5 -11z"/><ellipse cx="80" cy="134" rx="22" ry="5"/></g>
 </g>
 <g text-anchor="middle">
-<text x="100" y="196" font-size="15" font-weight="900" fill="#b07a12">과부하</text><text x="100" y="218" font-size="12" font-weight="700" fill="#5d6a66">꼭지를 너무 많이 틀었어요</text><text x="100" y="236" font-size="11.5" font-weight="700" fill="#8d9592">→ 작은 차단기</text>
-<text x="280" y="196" font-size="15" font-weight="900" fill="#c73a2e">합선 (단락)</text><text x="280" y="218" font-size="12" font-weight="700" fill="#5d6a66">관이 터졌어요</text><text x="280" y="236" font-size="11.5" font-weight="700" fill="#8d9592">→ 바로 '펑', 작은 차단기</text>
-<text x="460" y="196" font-size="15" font-weight="900" fill="#1f5fbf">누전 (지락)</text><text x="460" y="218" font-size="12" font-weight="700" fill="#5d6a66">이음새에서 새요</text><text x="460" y="236" font-size="11.5" font-weight="700" fill="#8d9592">→ 큰 차단기(누전차단기)</text>
+<text x="100" y="192" font-size="15" font-weight="900" fill="#b07a12">과부하</text><text x="100" y="214" font-size="12" font-weight="700" fill="#5d6a66">꼭지를 너무 많이 틀었어요</text><text x="100" y="236" font-size="11.5" font-weight="700" fill="#8d9592">→ 작은 차단기</text>
+<text x="280" y="192" font-size="15" font-weight="900" fill="#c73a2e">합선 (단락)</text><text x="280" y="214" font-size="12" font-weight="700" fill="#5d6a66">관이 터졌어요</text><text x="280" y="236" font-size="11.5" font-weight="700" fill="#8d9592">→ '펑', 작은 차단기</text>
+<text x="460" y="192" font-size="15" font-weight="900" fill="#1f5fbf">누전 (지락)</text><text x="460" y="214" font-size="12" font-weight="700" fill="#5d6a66">이음새에서 새요</text><text x="460" y="236" font-size="11.5" font-weight="700" fill="#8d9592">→ 큰 차단기</text>
 </g>
 </g>
 </svg>

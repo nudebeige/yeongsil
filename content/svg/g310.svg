@@ -17,12 +17,12 @@
 <g font-weight="900">
 <text x="392" y="70" font-size="15" fill="#1f5a4c">견적서 받으면</text>
 <text x="392" y="94" font-size="12.5" font-weight="700" fill="#5d6a66">① 여섯 칸이 다 있는지</text>
-<text x="392" y="116" font-size="12.5" font-weight="700" fill="#5d6a66">② 두세 곳을 같은 내용으로</text>
-<text x="392" y="138" font-size="12.5" font-weight="700" fill="#5d6a66">③ 빠진 칸은 적어 달라고</text>
+<text x="392" y="116" font-size="12.5" font-weight="700" fill="#5d6a66">② 두세 곳 비교하기</text>
+<text x="392" y="138" font-size="12.5" font-weight="700" fill="#5d6a66">③ 빠진 칸 물어보기</text>
 <text x="392" y="186" font-size="15" fill="#c73a2e">이런 곳은 조심</text>
-<text x="392" y="210" font-size="12.5" font-weight="700" fill="#5d6a66">'일식'·'전기공사 일체'처럼</text>
+<text x="392" y="210" font-size="12.5" font-weight="700" fill="#5d6a66">'일식'처럼 뭉쳐서</text>
 <text x="392" y="230" font-size="12.5" font-weight="700" fill="#5d6a66">한 줄로만 적은 견적</text>
-<text x="392" y="252" font-size="12.5" font-weight="700" fill="#5d6a66">등록 없이 싸게 해 준다는 곳</text>
+<text x="392" y="252" font-size="12.5" font-weight="700" fill="#5d6a66">등록 없이 싸게</text>
 </g>
 </g>
 </svg>
