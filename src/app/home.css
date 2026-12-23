@@ -175,3 +175,22 @@
   .np.has119{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
   html:has(.call119){scroll-padding-bottom:calc(90px + env(safe-area-inset-bottom,0px))}
 }
+
+/* 노트북·모니터 첫 화면: 높이를 줄여 '증상으로 찾기' 첫 줄까지 한눈에 */
+@media (min-width:1100px){
+  .hp{
+    .hero{padding-block:30px 26px}
+    .hero .wrap{position:relative}
+    .hero h1{font-size:3.5rem}
+    .hero p{margin-top:10px}
+    .sticker{left:350px;right:auto;top:30px}
+    .search{margin-top:16px}
+    .ex{max-width:none}
+    .urgent .wrap{flex-wrap:nowrap;padding-block:12px}
+    .urgent b,.urgent span{flex:none}
+    .urgent b{margin-right:8px}
+    .urgent span{margin-left:auto}
+    .urgent a{padding:0 12px;white-space:nowrap}
+    #symptom{padding-top:28px}
+  }
+}
