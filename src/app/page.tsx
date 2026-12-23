@@ -2,7 +2,7 @@ import Link from "next/link";
 import TopBar from "@/components/TopBar";
 import Search from "@/components/Search";
 import PartOpener from "@/components/PartOpener";
-import { home, pages, searchIndex } from "@/lib/data";
+import { home, pages, searchIndex, URGENT_IDS } from "@/lib/data";
 
 export default function Home() {
   return (
@@ -41,8 +41,8 @@ export default function Home() {
             <h2>증상으로 찾기</h2>
             <p className="sub">지금 겪는 일과 가장 비슷한 것을 누르세요.</p>
             <div className="circles">
-              {home.circles.map(([id, w, t, c]) => (
-                <Link key={id + w} className={`circ ${c}`} href={`/${id}`}>
+              {home.circles.map(([id, w, t]) => (
+                <Link key={id + w} className={URGENT_IDS.includes(id) ? "circ red" : "circ"} href={`/${id}`}>
                   <span className="o">{w}</span>
                   <span className="t">{t}</span>
                 </Link>

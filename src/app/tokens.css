@@ -1,0 +1,21 @@
+/* 영실 공통 디자인 값 — 첫 화면(home.css)과 쪽 화면(note.css)이 함께 씀
+   색마다 뜻이 하나: 초록 = 영실·직접 해도 됨 / 빨강 = 위험·멈춤 / 노랑 = 채울 칸·눈으로만 / 파랑 = 수도 비유·보기만
+   글자 6단계: 12 · 14 · 16 · 18 · 22 · 제목 / 모서리 3단계: 8 · 12 · 둥근 알약 */
+:root{
+  --c-bg:#ffffff; --c-ink:#1d2623; --c-muted:#5d6a66; --c-line:#dfe3df; --c-panel:#f4f5f2; --c-panel-edge:#c9cdc8;
+  --c-green:#1f5a4c; --c-green-soft:#e3efe9; --c-red:#c02d21; --c-red-soft:#fdecea;
+  --c-amber:#f0b02c; --c-amber-ink:#8a5a00; --c-amber-soft:#fdf3dc; --c-water:#2a6fae; --c-water-soft:#e8f1f9; --c-ok:#2a7a50;
+  /* 흰 글자를 얹는 칠: 어두운 화면에서도 그대로 */
+  --c-fill-green:#1f5a4c; --c-fill-red:#c93226; --c-fill-ink:#1d2623;
+  --fs-1:.75rem; --fs-2:.875rem; --fs-3:1rem; --fs-4:1.125rem; --fs-5:1.375rem; --fs-6:clamp(1.875rem,1.2rem + 3.2vw,2.5rem);
+  --r-1:8px; --r-2:12px; --r-pill:999px;
+}
+@media (prefers-color-scheme:dark){:root{
+  --c-bg:#141917; --c-ink:#e9eeeb; --c-muted:#9aa8a3; --c-line:#33403b; --c-panel:#1f2623; --c-panel-edge:#46534e;
+  --c-green:#6cc4a8; --c-green-soft:#21352e; --c-red:#ff8071; --c-red-soft:#3d2320;
+  --c-amber:#f2bd4b; --c-amber-ink:#f2bd4b; --c-amber-soft:#3a3120; --c-water:#7ab4e8; --c-water-soft:#1c2c3b; --c-ok:#5cc28a;
+  --c-fill-green:#2b7462; --c-fill-ink:#4b5853;
+}}
+
+/* 한글이 낱말 중간에서 끊기지 않게 */
+body{word-break:keep-all;overflow-wrap:break-word}

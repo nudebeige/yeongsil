@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Noto_Sans_KR } from "next/font/google";
+import "./tokens.css";
 import "./home.css";
 import "./note.css";
 
